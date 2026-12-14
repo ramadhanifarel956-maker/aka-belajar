@@ -1,1 +1,1 @@
-jangan lupa makan
+jangan lupa istirahat yang cukup dan jaga kesehatanmu!
